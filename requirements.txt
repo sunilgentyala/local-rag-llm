@@ -30,4 +30,4 @@ duckduckgo-search>=6.0.0
 pandas>=2.0.0
 
 # Config
-python-dotenv==1.0.1
+python-dotenv==1.2.2
